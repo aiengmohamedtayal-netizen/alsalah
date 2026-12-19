@@ -1,0 +1,6 @@
+{
+  "name": "الصلاة",
+  "description": "تطبيق مواقيت الصلاة والأذان والتنبيه الصوتي قبل الصلاة مع الأذكار والقبلة والقرآن الكريم دون إنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

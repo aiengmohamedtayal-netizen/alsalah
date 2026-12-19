@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">الصلاة</string>
+    <string name="widget_description">مواقيت الصلاة والعد التنازلي للصلاة القادمة</string>
+    <string name="nav_prayers">المواقيت</string>
+    <string name="nav_azkar">الأذكار</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_quran">القرآن</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="channel_adhan_name">أذان الصلاة</string>
+    <string name="channel_adhan_desc">تنبيهات الأذان الفورية عند دخول وقت الصلاة</string>
+    <string name="channel_pre_prayer_name">التذكير الصوتي قبل الصلاة</string>
+    <string name="channel_pre_prayer_desc">تذكير وتنبيه صوتي باللغة العربية قبل موعد الأذان</string>
+    <string name="adhan_stop_action">إيقاف الأذان</string>
+    <string name="adhan_mute_action">كتم الصوت</string>
+    <string name="adhan_now_title">حان الآن موعد أذان</string>
+    <string name="pre_prayer_title">تذكير بقرب الصلاة</string>
+    <string name="cd_app_hero">صورة محراب إسلامي</string>
+    <string name="cd_gps_refresh">تحديث الموقع عبر GPS</string>
+    <string name="cd_city_picker">اختيار المدينة</string>
+    <string name="cd_prayer_alert_settings">إعدادات تنبيه الصلاة</string>
+    <string name="cd_qibla_compass">بوصلة اتجاه القبلة</string>
+    <string name="cd_tasbih_button">زر التسبيح</string>
+    <string name="cd_reset_tasbih">إعادة تعيين العداد</string>
+    <string name="cd_bookmark">حفظ علامة مرجعية</string>
+</resources>
